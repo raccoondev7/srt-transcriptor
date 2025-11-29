@@ -4,7 +4,7 @@
 Simple Python script that converts `.srt` subtitle files into a plain-text transcript with time markers every N seconds.
 
 Example use:  
-Create a clean transcript of a movie or lecture with `[HH:MM:SS]` reference points so you can follow along in the video.
+This script removes timestamps from an .srt file and replaces them with a periodical timestamp for reference(interval set at 30 seconds)
 
 ## Features
 - Lists all `.srt` files in the current directory
@@ -57,6 +57,4 @@ pyinstaller --onefile srt-transcript.py
 The executable will be in `dist/`.
 Put your `.srt` files next to it and run.
 
-```
-::contentReference[oaicite:0]{index=0}
-```
+
