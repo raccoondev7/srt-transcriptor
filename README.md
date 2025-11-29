@@ -1,5 +1,5 @@
 
-# srt-Transcriptor
+# The Srt Subtitle Transcriptor
 
 Simple Python script that converts `.srt` subtitle files into a plain-text transcript with time markers every N seconds.
 
